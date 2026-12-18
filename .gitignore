@@ -1,0 +1,17 @@
+# VS Code
+.vscode/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset
+housing.csv
+
+# other notebooks
+test_with_skewed_fix_expt.ipynb
